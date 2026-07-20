@@ -1,0 +1,5 @@
+streamlit
+google-api-python-client
+pandas
+pymongo
+psycopg2-binary
